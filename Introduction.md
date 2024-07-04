@@ -1,7 +1,3 @@
-### Xera Documentation: Introduction
-
-#### Introduction
-
 Xera is a modern and user-friendly client area template specifically designed for MyOwnFreeHost (MOFH) resellers. It aims to provide a seamless and professional experience for clients managing their web hosting accounts. With Xera, resellers can offer a polished interface that simplifies account management, support, and service provisioning. The template integrates tightly with the MOFH API, ensuring automated processes and reducing manual workload for administrators.
 
 Xera stands out due to its responsive design, intuitive navigation, and comprehensive feature set that addresses the needs of both resellers and their clients. By leveraging Xera, MOFH resellers can enhance customer satisfaction, streamline operations, and improve the overall efficiency of their hosting services.
